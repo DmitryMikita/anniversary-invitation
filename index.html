@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Для нас двоих</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <section class="screen intro active" id="intro" aria-label="Приглашение">
+      <p class="eyebrow">особенное приглашение</p>
+      <button class="envelope-wrap" id="open-envelope" aria-label="Открыть приглашение">
+        <span class="envelope-shadow"></span>
+        <span class="envelope">
+          <span class="flap"></span>
+          <span class="letter-preview"><span>Для моей<br>любимой</span></span>
+          <span class="envelope-front"><span>Маша,<br>приглашаю тебя<br>в наше маленькое<br>путешествие</span></span>
+          <span class="heart-seal" aria-hidden="true">♥</span>
+        </span>
+      </button>
+      <p class="hint">Нажми на сердечко</p>
+    </section>
+
+    <section class="screen invitation" id="invitation" aria-label="Программа дня" hidden>
+      <div class="content invitation-content">
+        <button class="text-button home" data-go="intro">← к конверту</button>
+        <p class="eyebrow">наша годовщина</p>
+        <h1>Ещё один день,<br><em>который я хочу<br>разделить с тобой</em></h1>
+        <p class="lead">Прошло уже столько прекрасных моментов, но самый любимый мой план по‑прежнему простой: быть рядом с тобой. Я приготовил для нас день без спешки, с тёплыми разговорами, вкусной едой и новыми воспоминаниями.</p>
+
+        <div class="gallery wedding-gallery" aria-label="Наши фотографии">
+          <img src="assets/wedding/photo_2026-07-10_13-58-36.jpg" alt="Наша свадебная фотография" class="gallery-main">
+          <img src="assets/wedding/photo_2026-07-10_13-58-21.jpg" alt="Наша свадебная фотография" class="gallery-side">
+          <img src="assets/wedding/photo_2026-07-10_13-58-26.jpg" alt="Наша свадебная фотография" class="gallery-side">
+        </div>
+
+        <div class="schedule">
+          <h2>Программа дня</h2>
+          <ol>
+            <li><time>10:00</time><span>Красиво одеваемся и едем вкусно и сытно завтракать в Big Apple.</span></li>
+            <li><time>12:00</time><span>Проводим это время вместе — так, как захотим.</span></li>
+            <li><time>13:00</time><span>Оставляю тебя наедине с психологиней.</span></li>
+            <li><time>15:00</time><span>Заселяемся в наш свадебный номер в отеле. Ходим в зал, бассейн. В общем, тусим, потому что это наш день! ;)</span></li>
+            <li><time>18:00</time><span>Проводим романтический ужин в Меге.</span></li>
+            <li><time>…</time><span>Ну а дальше — всё, что мы захотим <span class="inline-heart" aria-label="сердечко">♥</span></span></li>
+          </ol>
+        </div>
+        <button class="primary-button" data-go="hotel">Узнать, куда мы едем <span>→</span></button>
+      </div>
+    </section>
+
+    <section class="screen hotel" id="hotel" aria-label="Наш отель" hidden>
+      <div class="content hotel-content">
+        <button class="text-button" data-go="invitation">← к программе дня</button>
+        <p class="eyebrow">наш маленький побег</p>
+        <h1>Место для<br><em>нашей годовщины</em></h1>
+        <div class="hotel-grid" aria-label="Фотографии отеля">
+          <img src="assets/hotel/857119858.jpg" alt="Отель">
+          <img src="assets/hotel/857119872.jpg" alt="Отель">
+          <img src="assets/hotel/857119932.jpg" alt="Отель">
+        </div>
+        <div class="details">
+          <div><span>Заезд</span><strong>12.07 в 15:00</strong></div>
+          <div><span>Выезд</span><strong>13.07 в 12:00</strong></div>
+          <div><span>Для нас</span><strong>Уютный номер, шикарный завтрак, бассейн, сауны и бани. И конечно — большая кровать для нас <span class="inline-heart" aria-label="сердечко">♥</span></strong></div>
+        </div>
+        <p class="closing">Пусть этот день станет ещё одной красивой главой нашей истории. Люблю тебя.</p>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
